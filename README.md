@@ -1,6 +1,6 @@
-# Moule Dar
+# Cake Pan Converter
 
-Une recette prévoit un moule rond de 20 cm et vous avez un 24 cm. Moule Dar ajuste les ingrédients pour garder la même épaisseur de pâte dans deux moules ronds à parois droites. Le temps de cuisson reste à apprécier séparément.
+Une recette prévoit un moule rond de 20 cm et vous avez un 24 cm. Cake Pan Converter ajuste les ingrédients pour garder la même épaisseur de pâte dans deux moules ronds à parois droites. Le temps de cuisson reste à apprécier séparément.
 
 ## Lancer
 
@@ -22,4 +22,4 @@ Entrez une quantité décimale puis un espace et son libellé sur chaque ligne (
 
 [Tandoor Recipes](https://github.com/TandoorRecipes/recipes) propose notamment le redimensionnement des recettes. Sa [version du 1er décembre 2026](https://github.com/TandoorRecipes/recipes/releases/tag/2.7.9) corrige entre autres un calcul de propriétés par portion. Licence AGPL-3.0 assortie de la Commons Clause. Les deux projets documentent une installation avec Docker.
 
-Moule Dar part des dimensions physiques du moule. Le code et les données ont été créés pour cet outil. Aucun composant de ces projets n’est distribué ici.
+Cake Pan Converter part des dimensions physiques du moule. Le code et les données ont été créés pour cet outil. Aucun composant de ces projets n’est distribué ici.
