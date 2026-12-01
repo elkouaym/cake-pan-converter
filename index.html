@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Moule Dar</title>
+<style>
+* { box-sizing: border-box; }
+body { background: #f9f4e9; color: #34241c; margin: 0; font: 1.05rem/1.55 'DM Sans', sans-serif; }
+main { max-width: 42rem; margin: auto; padding: 2rem 1.25rem; }
+h1 { font: bold clamp(2.6rem,9vw,4.8rem)/1.05 Georgia,serif; margin: .3em 0; }
+.diametres { display: flex; flex-wrap: wrap; gap: 1rem; }
+label { display: block; font-weight: bold; margin-top: 1rem; }
+input, textarea { display: block; border: 1px solid #90796b; border-radius: .4rem; padding: .6rem; color: inherit; background: #fffdfa; font: inherit; }
+input { width: 9em; } textarea { width: 100%; }
+section { background: #244c41; color: white; padding: .2rem 1.3rem 1rem; border-radius: .7rem; margin-top: 1.5rem; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; }
+</style>
+<script defer src="calcul.js"></script>
+</head>
+<body><main>
+<h1>Moule Dar</h1>
+<p>Changez de moule rond en gardant la même épaisseur de pâte. Mesurez chaque diamètre à l’intérieur, en passant par le centre.</p>
+<div class="diametres">
+<label>Moule de la recette (cm)<input id="origine" type="number" step="any" value="20" required></label>
+<label>Mon moule (cm)<input id="cible" type="number" step="any" value="24" required></label>
+</div>
+<label for="ingredients">Ingrédients de la recette</label>
+<small>Une ligne par ingrédient, quantité en premier. Exemple fictif à modifier.</small>
+<textarea rows="5" id="ingredients">200 g de farine
+125 ml de lait
+80 g de sucre</textarea>
+<section aria-live="polite"><h2>Quantités pour mon moule</h2><pre id="resultat"></pre></section>
+</main></body></html>
